@@ -1,0 +1,74 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Desarrollos\\.NET\\ApiServiciosAngular\\ApiServiciosAngular\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{28FA9FEC-9F34-4CA6-855B-6606EA9813B8}|ApiServiciosAngular\\ApiServiciosAngular.csproj|d:\\desarrollos\\.net\\apiserviciosangular\\apiserviciosangular\\apiserviciosangular\\controllers\\servicioscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{28FA9FEC-9F34-4CA6-855B-6606EA9813B8}|ApiServiciosAngular\\ApiServiciosAngular.csproj|solutionrelative:apiserviciosangular\\controllers\\servicioscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{28FA9FEC-9F34-4CA6-855B-6606EA9813B8}|ApiServiciosAngular\\ApiServiciosAngular.csproj|d:\\desarrollos\\.net\\apiserviciosangular\\apiserviciosangular\\apiserviciosangular\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{28FA9FEC-9F34-4CA6-855B-6606EA9813B8}|ApiServiciosAngular\\ApiServiciosAngular.csproj|solutionrelative:apiserviciosangular\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{28FA9FEC-9F34-4CA6-855B-6606EA9813B8}|ApiServiciosAngular\\ApiServiciosAngular.csproj|d:\\desarrollos\\.net\\apiserviciosangular\\apiserviciosangular\\apiserviciosangular\\models\\servicios.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{28FA9FEC-9F34-4CA6-855B-6606EA9813B8}|ApiServiciosAngular\\ApiServiciosAngular.csproj|solutionrelative:apiserviciosangular\\models\\servicios.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Servicios.cs",
+              "DocumentMoniker": "D:\\Desarrollos\\.NET\\ApiServiciosAngular\\ApiServiciosAngular\\ApiServiciosAngular\\Models\\Servicios.cs",
+              "RelativeDocumentMoniker": "ApiServiciosAngular\\Models\\Servicios.cs",
+              "ToolTip": "D:\\Desarrollos\\.NET\\ApiServiciosAngular\\ApiServiciosAngular\\ApiServiciosAngular\\Models\\Servicios.cs",
+              "RelativeToolTip": "ApiServiciosAngular\\Models\\Servicios.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-14T02:14:06.478Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Desarrollos\\.NET\\ApiServiciosAngular\\ApiServiciosAngular\\ApiServiciosAngular\\Program.cs",
+              "RelativeDocumentMoniker": "ApiServiciosAngular\\Program.cs",
+              "ToolTip": "D:\\Desarrollos\\.NET\\ApiServiciosAngular\\ApiServiciosAngular\\ApiServiciosAngular\\Program.cs",
+              "RelativeToolTip": "ApiServiciosAngular\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-14T01:59:32.002Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ServiciosController.cs",
+              "DocumentMoniker": "D:\\Desarrollos\\.NET\\ApiServiciosAngular\\ApiServiciosAngular\\ApiServiciosAngular\\Controllers\\ServiciosController.cs",
+              "RelativeDocumentMoniker": "ApiServiciosAngular\\Controllers\\ServiciosController.cs",
+              "ToolTip": "D:\\Desarrollos\\.NET\\ApiServiciosAngular\\ApiServiciosAngular\\ApiServiciosAngular\\Controllers\\ServiciosController.cs",
+              "RelativeToolTip": "ApiServiciosAngular\\Controllers\\ServiciosController.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAowAYAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-14T01:51:34.229Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

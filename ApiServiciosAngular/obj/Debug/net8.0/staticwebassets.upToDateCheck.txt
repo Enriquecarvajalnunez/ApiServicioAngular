@@ -1,0 +1,10 @@
+wwwroot\imagenes\Basesdedatos.jpg
+wwwroot\imagenes\ciberseguridad.jpg
+wwwroot\imagenes\Cloudservices.jpg
+wwwroot\imagenes\ConsultoriaTecnologica.jpg
+wwwroot\imagenes\DesarrolloMovil.jpg
+wwwroot\imagenes\desarrollosoftware.jpg
+wwwroot\imagenes\Diseñopagweb.jpg
+wwwroot\imagenes\inteligenciaartificial.jpg
+wwwroot\imagenes\outsorcing.jpg
+wwwroot\imagenes\Soporteymantenimientosoftware.jpg

@@ -1,0 +1,65 @@
+{
+  "Files": [
+    {
+      "Id": "D:\\Desarrollos\\.NET\\ApiServiciosAngular\\ApiServiciosAngular\\ApiServiciosAngular\\wwwroot\\imagenes\\Basesdedatos.jpg",
+      "PackagePath": "staticwebassets\\imagenes\\Basesdedatos.jpg"
+    },
+    {
+      "Id": "D:\\Desarrollos\\.NET\\ApiServiciosAngular\\ApiServiciosAngular\\ApiServiciosAngular\\wwwroot\\imagenes\\Cloudservices.jpg",
+      "PackagePath": "staticwebassets\\imagenes\\Cloudservices.jpg"
+    },
+    {
+      "Id": "D:\\Desarrollos\\.NET\\ApiServiciosAngular\\ApiServiciosAngular\\ApiServiciosAngular\\wwwroot\\imagenes\\ConsultoriaTecnologica.jpg",
+      "PackagePath": "staticwebassets\\imagenes\\ConsultoriaTecnologica.jpg"
+    },
+    {
+      "Id": "D:\\Desarrollos\\.NET\\ApiServiciosAngular\\ApiServiciosAngular\\ApiServiciosAngular\\wwwroot\\imagenes\\DesarrolloMovil.jpg",
+      "PackagePath": "staticwebassets\\imagenes\\DesarrolloMovil.jpg"
+    },
+    {
+      "Id": "D:\\Desarrollos\\.NET\\ApiServiciosAngular\\ApiServiciosAngular\\ApiServiciosAngular\\wwwroot\\imagenes\\Diseñopagweb.jpg",
+      "PackagePath": "staticwebassets\\imagenes\\Diseñopagweb.jpg"
+    },
+    {
+      "Id": "D:\\Desarrollos\\.NET\\ApiServiciosAngular\\ApiServiciosAngular\\ApiServiciosAngular\\wwwroot\\imagenes\\Soporteymantenimientosoftware.jpg",
+      "PackagePath": "staticwebassets\\imagenes\\Soporteymantenimientosoftware.jpg"
+    },
+    {
+      "Id": "D:\\Desarrollos\\.NET\\ApiServiciosAngular\\ApiServiciosAngular\\ApiServiciosAngular\\wwwroot\\imagenes\\ciberseguridad.jpg",
+      "PackagePath": "staticwebassets\\imagenes\\ciberseguridad.jpg"
+    },
+    {
+      "Id": "D:\\Desarrollos\\.NET\\ApiServiciosAngular\\ApiServiciosAngular\\ApiServiciosAngular\\wwwroot\\imagenes\\desarrollosoftware.jpg",
+      "PackagePath": "staticwebassets\\imagenes\\desarrollosoftware.jpg"
+    },
+    {
+      "Id": "D:\\Desarrollos\\.NET\\ApiServiciosAngular\\ApiServiciosAngular\\ApiServiciosAngular\\wwwroot\\imagenes\\inteligenciaartificial.jpg",
+      "PackagePath": "staticwebassets\\imagenes\\inteligenciaartificial.jpg"
+    },
+    {
+      "Id": "D:\\Desarrollos\\.NET\\ApiServiciosAngular\\ApiServiciosAngular\\ApiServiciosAngular\\wwwroot\\imagenes\\outsorcing.jpg",
+      "PackagePath": "staticwebassets\\imagenes\\outsorcing.jpg"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.ApiServiciosAngular.Microsoft.AspNetCore.StaticWebAssetEndpoints.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssetEndpoints.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.ApiServiciosAngular.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.build.ApiServiciosAngular.props",
+      "PackagePath": "build\\ApiServiciosAngular.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildMultiTargeting.ApiServiciosAngular.props",
+      "PackagePath": "buildMultiTargeting\\ApiServiciosAngular.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildTransitive.ApiServiciosAngular.props",
+      "PackagePath": "buildTransitive\\ApiServiciosAngular.props"
+    }
+  ],
+  "ElementsToRemove": []
+}

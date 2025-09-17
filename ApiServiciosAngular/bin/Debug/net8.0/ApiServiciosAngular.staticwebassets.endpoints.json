@@ -1,0 +1,826 @@
+{
+  "Version": 1,
+  "ManifestType": "Build",
+  "Endpoints": [
+    {
+      "Route": "imagenes/Basesdedatos.jpg",
+      "AssetFile": "imagenes/Basesdedatos.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "30498"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"W4FALwpdfXD6LDziIvP8kG0NrCGCYwzv9YlyKazi3R4=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sun, 14 Sep 2025 02:33:50 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-W4FALwpdfXD6LDziIvP8kG0NrCGCYwzv9YlyKazi3R4="
+        }
+      ]
+    },
+    {
+      "Route": "imagenes/Basesdedatos.p7ha1q85ub.jpg",
+      "AssetFile": "imagenes/Basesdedatos.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "30498"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"W4FALwpdfXD6LDziIvP8kG0NrCGCYwzv9YlyKazi3R4=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sun, 14 Sep 2025 02:33:50 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "p7ha1q85ub"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-W4FALwpdfXD6LDziIvP8kG0NrCGCYwzv9YlyKazi3R4="
+        },
+        {
+          "Name": "label",
+          "Value": "imagenes/Basesdedatos.jpg"
+        }
+      ]
+    },
+    {
+      "Route": "imagenes/Cloudservices.8o96z7lti4.jpg",
+      "AssetFile": "imagenes/Cloudservices.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "230774"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"iHqEvoHASGCaek9UrYkJl/Td1Ywbl6GQmWuPU6Qt1xc=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sun, 14 Sep 2025 02:29:37 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "8o96z7lti4"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-iHqEvoHASGCaek9UrYkJl/Td1Ywbl6GQmWuPU6Qt1xc="
+        },
+        {
+          "Name": "label",
+          "Value": "imagenes/Cloudservices.jpg"
+        }
+      ]
+    },
+    {
+      "Route": "imagenes/Cloudservices.jpg",
+      "AssetFile": "imagenes/Cloudservices.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "230774"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"iHqEvoHASGCaek9UrYkJl/Td1Ywbl6GQmWuPU6Qt1xc=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sun, 14 Sep 2025 02:29:37 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-iHqEvoHASGCaek9UrYkJl/Td1Ywbl6GQmWuPU6Qt1xc="
+        }
+      ]
+    },
+    {
+      "Route": "imagenes/ConsultoriaTecnologica.jpg",
+      "AssetFile": "imagenes/ConsultoriaTecnologica.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "6027"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"7sr/gf85U6WNl6tsgkPmWFFcqxiOJ73HBi5067lwhfk=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sun, 14 Sep 2025 02:27:56 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-7sr/gf85U6WNl6tsgkPmWFFcqxiOJ73HBi5067lwhfk="
+        }
+      ]
+    },
+    {
+      "Route": "imagenes/ConsultoriaTecnologica.u9jqpuafth.jpg",
+      "AssetFile": "imagenes/ConsultoriaTecnologica.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "6027"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"7sr/gf85U6WNl6tsgkPmWFFcqxiOJ73HBi5067lwhfk=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sun, 14 Sep 2025 02:27:56 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "u9jqpuafth"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-7sr/gf85U6WNl6tsgkPmWFFcqxiOJ73HBi5067lwhfk="
+        },
+        {
+          "Name": "label",
+          "Value": "imagenes/ConsultoriaTecnologica.jpg"
+        }
+      ]
+    },
+    {
+      "Route": "imagenes/DesarrolloMovil.jpg",
+      "AssetFile": "imagenes/DesarrolloMovil.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "36322"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"4PbqSzjglPIJkcmf3V9NmfkXgMTtFmc22QWQYSlfuxc=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sun, 14 Sep 2025 02:27:12 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-4PbqSzjglPIJkcmf3V9NmfkXgMTtFmc22QWQYSlfuxc="
+        }
+      ]
+    },
+    {
+      "Route": "imagenes/DesarrolloMovil.ou5leembsf.jpg",
+      "AssetFile": "imagenes/DesarrolloMovil.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "36322"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"4PbqSzjglPIJkcmf3V9NmfkXgMTtFmc22QWQYSlfuxc=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sun, 14 Sep 2025 02:27:12 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "ou5leembsf"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-4PbqSzjglPIJkcmf3V9NmfkXgMTtFmc22QWQYSlfuxc="
+        },
+        {
+          "Name": "label",
+          "Value": "imagenes/DesarrolloMovil.jpg"
+        }
+      ]
+    },
+    {
+      "Route": "imagenes/Diseñopagweb.jpg",
+      "AssetFile": "imagenes/Diseñopagweb.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "117417"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"hX0CgeIPR9z55/ZD/jqvBNrjYE/E7voakyKnCblAykE=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sun, 14 Sep 2025 02:26:21 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-hX0CgeIPR9z55/ZD/jqvBNrjYE/E7voakyKnCblAykE="
+        }
+      ]
+    },
+    {
+      "Route": "imagenes/Diseñopagweb.v7mgqxf9id.jpg",
+      "AssetFile": "imagenes/Diseñopagweb.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "117417"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"hX0CgeIPR9z55/ZD/jqvBNrjYE/E7voakyKnCblAykE=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sun, 14 Sep 2025 02:26:21 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "v7mgqxf9id"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-hX0CgeIPR9z55/ZD/jqvBNrjYE/E7voakyKnCblAykE="
+        },
+        {
+          "Name": "label",
+          "Value": "imagenes/Diseñopagweb.jpg"
+        }
+      ]
+    },
+    {
+      "Route": "imagenes/Soporteymantenimientosoftware.87g4bypn7x.jpg",
+      "AssetFile": "imagenes/Soporteymantenimientosoftware.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "50717"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"/NH9GN7g4AqENZ+z/rMqzEY66np9pvk0XjJf6e6rDoM=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sun, 14 Sep 2025 02:32:15 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "87g4bypn7x"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-/NH9GN7g4AqENZ+z/rMqzEY66np9pvk0XjJf6e6rDoM="
+        },
+        {
+          "Name": "label",
+          "Value": "imagenes/Soporteymantenimientosoftware.jpg"
+        }
+      ]
+    },
+    {
+      "Route": "imagenes/Soporteymantenimientosoftware.jpg",
+      "AssetFile": "imagenes/Soporteymantenimientosoftware.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "50717"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"/NH9GN7g4AqENZ+z/rMqzEY66np9pvk0XjJf6e6rDoM=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sun, 14 Sep 2025 02:32:15 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-/NH9GN7g4AqENZ+z/rMqzEY66np9pvk0XjJf6e6rDoM="
+        }
+      ]
+    },
+    {
+      "Route": "imagenes/ciberseguridad.0sj145nh5k.jpg",
+      "AssetFile": "imagenes/ciberseguridad.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "137364"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"oH0xsWhhsf/2Y4Bxarpqfp1RNY6S3lcCuhtBdvquoq8=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sun, 14 Sep 2025 02:30:09 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "0sj145nh5k"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-oH0xsWhhsf/2Y4Bxarpqfp1RNY6S3lcCuhtBdvquoq8="
+        },
+        {
+          "Name": "label",
+          "Value": "imagenes/ciberseguridad.jpg"
+        }
+      ]
+    },
+    {
+      "Route": "imagenes/ciberseguridad.jpg",
+      "AssetFile": "imagenes/ciberseguridad.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "137364"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"oH0xsWhhsf/2Y4Bxarpqfp1RNY6S3lcCuhtBdvquoq8=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sun, 14 Sep 2025 02:30:09 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-oH0xsWhhsf/2Y4Bxarpqfp1RNY6S3lcCuhtBdvquoq8="
+        }
+      ]
+    },
+    {
+      "Route": "imagenes/desarrollosoftware.5s69lj19bx.jpg",
+      "AssetFile": "imagenes/desarrollosoftware.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "10377"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"lTvZnRovdNA6noYV0/OafsBUlohuaz5VouQYU31FR7A=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sun, 14 Sep 2025 02:24:21 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "5s69lj19bx"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-lTvZnRovdNA6noYV0/OafsBUlohuaz5VouQYU31FR7A="
+        },
+        {
+          "Name": "label",
+          "Value": "imagenes/desarrollosoftware.jpg"
+        }
+      ]
+    },
+    {
+      "Route": "imagenes/desarrollosoftware.jpg",
+      "AssetFile": "imagenes/desarrollosoftware.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "10377"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"lTvZnRovdNA6noYV0/OafsBUlohuaz5VouQYU31FR7A=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sun, 14 Sep 2025 02:24:21 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-lTvZnRovdNA6noYV0/OafsBUlohuaz5VouQYU31FR7A="
+        }
+      ]
+    },
+    {
+      "Route": "imagenes/inteligenciaartificial.jpg",
+      "AssetFile": "imagenes/inteligenciaartificial.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "90462"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"+RJmHOcGP2ewA3Dd2v8uq2sbuSK+rHg5d0AA6wtYVD0=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sun, 14 Sep 2025 02:34:29 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-+RJmHOcGP2ewA3Dd2v8uq2sbuSK+rHg5d0AA6wtYVD0="
+        }
+      ]
+    },
+    {
+      "Route": "imagenes/inteligenciaartificial.rrm7m2ihac.jpg",
+      "AssetFile": "imagenes/inteligenciaartificial.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "90462"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"+RJmHOcGP2ewA3Dd2v8uq2sbuSK+rHg5d0AA6wtYVD0=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sun, 14 Sep 2025 02:34:29 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "rrm7m2ihac"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-+RJmHOcGP2ewA3Dd2v8uq2sbuSK+rHg5d0AA6wtYVD0="
+        },
+        {
+          "Name": "label",
+          "Value": "imagenes/inteligenciaartificial.jpg"
+        }
+      ]
+    },
+    {
+      "Route": "imagenes/outsorcing.jpg",
+      "AssetFile": "imagenes/outsorcing.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "46415"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"xhEnq2tdcnVak0ppaZrTBLJ6n5ET4zejb5IzJUCETSA=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sun, 14 Sep 2025 02:28:44 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-xhEnq2tdcnVak0ppaZrTBLJ6n5ET4zejb5IzJUCETSA="
+        }
+      ]
+    },
+    {
+      "Route": "imagenes/outsorcing.m4y0tiiqyr.jpg",
+      "AssetFile": "imagenes/outsorcing.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "46415"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"xhEnq2tdcnVak0ppaZrTBLJ6n5ET4zejb5IzJUCETSA=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sun, 14 Sep 2025 02:28:44 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "m4y0tiiqyr"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-xhEnq2tdcnVak0ppaZrTBLJ6n5ET4zejb5IzJUCETSA="
+        },
+        {
+          "Name": "label",
+          "Value": "imagenes/outsorcing.jpg"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1052 @@
+{
+  "Version": 1,
+  "Hash": "IjGJxa1RUc+I8teTMrWrYqeTNvp7BR8pHx9aAMNwLtc=",
+  "Source": "ApiServiciosAngular",
+  "BasePath": "_content/ApiServiciosAngular",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [
+    {
+      "Name": "ApiServiciosAngular\\wwwroot",
+      "Source": "ApiServiciosAngular",
+      "ContentRoot": "D:\\Desarrollos\\.NET\\ApiServiciosAngular\\ApiServiciosAngular\\ApiServiciosAngular\\wwwroot\\",
+      "BasePath": "_content/ApiServiciosAngular",
+      "Pattern": "**"
+    }
+  ],
+  "Assets": [
+    {
+      "Identity": "D:\\Desarrollos\\.NET\\ApiServiciosAngular\\ApiServiciosAngular\\ApiServiciosAngular\\wwwroot\\imagenes\\Basesdedatos.jpg",
+      "SourceId": "ApiServiciosAngular",
+      "SourceType": "Discovered",
+      "ContentRoot": "D:\\Desarrollos\\.NET\\ApiServiciosAngular\\ApiServiciosAngular\\ApiServiciosAngular\\wwwroot\\",
+      "BasePath": "_content/ApiServiciosAngular",
+      "RelativePath": "imagenes/Basesdedatos#[.{fingerprint}]?.jpg",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "p7ha1q85ub",
+      "Integrity": "W4FALwpdfXD6LDziIvP8kG0NrCGCYwzv9YlyKazi3R4=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\imagenes\\Basesdedatos.jpg"
+    },
+    {
+      "Identity": "D:\\Desarrollos\\.NET\\ApiServiciosAngular\\ApiServiciosAngular\\ApiServiciosAngular\\wwwroot\\imagenes\\ciberseguridad.jpg",
+      "SourceId": "ApiServiciosAngular",
+      "SourceType": "Discovered",
+      "ContentRoot": "D:\\Desarrollos\\.NET\\ApiServiciosAngular\\ApiServiciosAngular\\ApiServiciosAngular\\wwwroot\\",
+      "BasePath": "_content/ApiServiciosAngular",
+      "RelativePath": "imagenes/ciberseguridad#[.{fingerprint}]?.jpg",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "0sj145nh5k",
+      "Integrity": "oH0xsWhhsf/2Y4Bxarpqfp1RNY6S3lcCuhtBdvquoq8=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\imagenes\\ciberseguridad.jpg"
+    },
+    {
+      "Identity": "D:\\Desarrollos\\.NET\\ApiServiciosAngular\\ApiServiciosAngular\\ApiServiciosAngular\\wwwroot\\imagenes\\Cloudservices.jpg",
+      "SourceId": "ApiServiciosAngular",
+      "SourceType": "Discovered",
+      "ContentRoot": "D:\\Desarrollos\\.NET\\ApiServiciosAngular\\ApiServiciosAngular\\ApiServiciosAngular\\wwwroot\\",
+      "BasePath": "_content/ApiServiciosAngular",
+      "RelativePath": "imagenes/Cloudservices#[.{fingerprint}]?.jpg",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "8o96z7lti4",
+      "Integrity": "iHqEvoHASGCaek9UrYkJl/Td1Ywbl6GQmWuPU6Qt1xc=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\imagenes\\Cloudservices.jpg"
+    },
+    {
+      "Identity": "D:\\Desarrollos\\.NET\\ApiServiciosAngular\\ApiServiciosAngular\\ApiServiciosAngular\\wwwroot\\imagenes\\ConsultoriaTecnologica.jpg",
+      "SourceId": "ApiServiciosAngular",
+      "SourceType": "Discovered",
+      "ContentRoot": "D:\\Desarrollos\\.NET\\ApiServiciosAngular\\ApiServiciosAngular\\ApiServiciosAngular\\wwwroot\\",
+      "BasePath": "_content/ApiServiciosAngular",
+      "RelativePath": "imagenes/ConsultoriaTecnologica#[.{fingerprint}]?.jpg",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "u9jqpuafth",
+      "Integrity": "7sr/gf85U6WNl6tsgkPmWFFcqxiOJ73HBi5067lwhfk=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\imagenes\\ConsultoriaTecnologica.jpg"
+    },
+    {
+      "Identity": "D:\\Desarrollos\\.NET\\ApiServiciosAngular\\ApiServiciosAngular\\ApiServiciosAngular\\wwwroot\\imagenes\\DesarrolloMovil.jpg",
+      "SourceId": "ApiServiciosAngular",
+      "SourceType": "Discovered",
+      "ContentRoot": "D:\\Desarrollos\\.NET\\ApiServiciosAngular\\ApiServiciosAngular\\ApiServiciosAngular\\wwwroot\\",
+      "BasePath": "_content/ApiServiciosAngular",
+      "RelativePath": "imagenes/DesarrolloMovil#[.{fingerprint}]?.jpg",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "ou5leembsf",
+      "Integrity": "4PbqSzjglPIJkcmf3V9NmfkXgMTtFmc22QWQYSlfuxc=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\imagenes\\DesarrolloMovil.jpg"
+    },
+    {
+      "Identity": "D:\\Desarrollos\\.NET\\ApiServiciosAngular\\ApiServiciosAngular\\ApiServiciosAngular\\wwwroot\\imagenes\\desarrollosoftware.jpg",
+      "SourceId": "ApiServiciosAngular",
+      "SourceType": "Discovered",
+      "ContentRoot": "D:\\Desarrollos\\.NET\\ApiServiciosAngular\\ApiServiciosAngular\\ApiServiciosAngular\\wwwroot\\",
+      "BasePath": "_content/ApiServiciosAngular",
+      "RelativePath": "imagenes/desarrollosoftware#[.{fingerprint}]?.jpg",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "5s69lj19bx",
+      "Integrity": "lTvZnRovdNA6noYV0/OafsBUlohuaz5VouQYU31FR7A=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\imagenes\\desarrollosoftware.jpg"
+    },
+    {
+      "Identity": "D:\\Desarrollos\\.NET\\ApiServiciosAngular\\ApiServiciosAngular\\ApiServiciosAngular\\wwwroot\\imagenes\\Diseñopagweb.jpg",
+      "SourceId": "ApiServiciosAngular",
+      "SourceType": "Discovered",
+      "ContentRoot": "D:\\Desarrollos\\.NET\\ApiServiciosAngular\\ApiServiciosAngular\\ApiServiciosAngular\\wwwroot\\",
+      "BasePath": "_content/ApiServiciosAngular",
+      "RelativePath": "imagenes/Diseñopagweb#[.{fingerprint}]?.jpg",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "v7mgqxf9id",
+      "Integrity": "hX0CgeIPR9z55/ZD/jqvBNrjYE/E7voakyKnCblAykE=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\imagenes\\Diseñopagweb.jpg"
+    },
+    {
+      "Identity": "D:\\Desarrollos\\.NET\\ApiServiciosAngular\\ApiServiciosAngular\\ApiServiciosAngular\\wwwroot\\imagenes\\inteligenciaartificial.jpg",
+      "SourceId": "ApiServiciosAngular",
+      "SourceType": "Discovered",
+      "ContentRoot": "D:\\Desarrollos\\.NET\\ApiServiciosAngular\\ApiServiciosAngular\\ApiServiciosAngular\\wwwroot\\",
+      "BasePath": "_content/ApiServiciosAngular",
+      "RelativePath": "imagenes/inteligenciaartificial#[.{fingerprint}]?.jpg",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "rrm7m2ihac",
+      "Integrity": "+RJmHOcGP2ewA3Dd2v8uq2sbuSK+rHg5d0AA6wtYVD0=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\imagenes\\inteligenciaartificial.jpg"
+    },
+    {
+      "Identity": "D:\\Desarrollos\\.NET\\ApiServiciosAngular\\ApiServiciosAngular\\ApiServiciosAngular\\wwwroot\\imagenes\\outsorcing.jpg",
+      "SourceId": "ApiServiciosAngular",
+      "SourceType": "Discovered",
+      "ContentRoot": "D:\\Desarrollos\\.NET\\ApiServiciosAngular\\ApiServiciosAngular\\ApiServiciosAngular\\wwwroot\\",
+      "BasePath": "_content/ApiServiciosAngular",
+      "RelativePath": "imagenes/outsorcing#[.{fingerprint}]?.jpg",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "m4y0tiiqyr",
+      "Integrity": "xhEnq2tdcnVak0ppaZrTBLJ6n5ET4zejb5IzJUCETSA=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\imagenes\\outsorcing.jpg"
+    },
+    {
+      "Identity": "D:\\Desarrollos\\.NET\\ApiServiciosAngular\\ApiServiciosAngular\\ApiServiciosAngular\\wwwroot\\imagenes\\Soporteymantenimientosoftware.jpg",
+      "SourceId": "ApiServiciosAngular",
+      "SourceType": "Discovered",
+      "ContentRoot": "D:\\Desarrollos\\.NET\\ApiServiciosAngular\\ApiServiciosAngular\\ApiServiciosAngular\\wwwroot\\",
+      "BasePath": "_content/ApiServiciosAngular",
+      "RelativePath": "imagenes/Soporteymantenimientosoftware#[.{fingerprint}]?.jpg",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "87g4bypn7x",
+      "Integrity": "/NH9GN7g4AqENZ+z/rMqzEY66np9pvk0XjJf6e6rDoM=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\imagenes\\Soporteymantenimientosoftware.jpg"
+    }
+  ],
+  "Endpoints": [
+    {
+      "Route": "imagenes/Basesdedatos.jpg",
+      "AssetFile": "D:\\Desarrollos\\.NET\\ApiServiciosAngular\\ApiServiciosAngular\\ApiServiciosAngular\\wwwroot\\imagenes\\Basesdedatos.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "30498"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"W4FALwpdfXD6LDziIvP8kG0NrCGCYwzv9YlyKazi3R4=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sun, 14 Sep 2025 02:33:50 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-W4FALwpdfXD6LDziIvP8kG0NrCGCYwzv9YlyKazi3R4="
+        }
+      ]
+    },
+    {
+      "Route": "imagenes/Basesdedatos.p7ha1q85ub.jpg",
+      "AssetFile": "D:\\Desarrollos\\.NET\\ApiServiciosAngular\\ApiServiciosAngular\\ApiServiciosAngular\\wwwroot\\imagenes\\Basesdedatos.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "30498"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"W4FALwpdfXD6LDziIvP8kG0NrCGCYwzv9YlyKazi3R4=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sun, 14 Sep 2025 02:33:50 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "p7ha1q85ub"
+        },
+        {
+          "Name": "label",
+          "Value": "imagenes/Basesdedatos.jpg"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-W4FALwpdfXD6LDziIvP8kG0NrCGCYwzv9YlyKazi3R4="
+        }
+      ]
+    },
+    {
+      "Route": "imagenes/ciberseguridad.0sj145nh5k.jpg",
+      "AssetFile": "D:\\Desarrollos\\.NET\\ApiServiciosAngular\\ApiServiciosAngular\\ApiServiciosAngular\\wwwroot\\imagenes\\ciberseguridad.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "137364"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"oH0xsWhhsf/2Y4Bxarpqfp1RNY6S3lcCuhtBdvquoq8=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sun, 14 Sep 2025 02:30:09 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "0sj145nh5k"
+        },
+        {
+          "Name": "label",
+          "Value": "imagenes/ciberseguridad.jpg"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-oH0xsWhhsf/2Y4Bxarpqfp1RNY6S3lcCuhtBdvquoq8="
+        }
+      ]
+    },
+    {
+      "Route": "imagenes/ciberseguridad.jpg",
+      "AssetFile": "D:\\Desarrollos\\.NET\\ApiServiciosAngular\\ApiServiciosAngular\\ApiServiciosAngular\\wwwroot\\imagenes\\ciberseguridad.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "137364"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"oH0xsWhhsf/2Y4Bxarpqfp1RNY6S3lcCuhtBdvquoq8=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sun, 14 Sep 2025 02:30:09 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-oH0xsWhhsf/2Y4Bxarpqfp1RNY6S3lcCuhtBdvquoq8="
+        }
+      ]
+    },
+    {
+      "Route": "imagenes/Cloudservices.8o96z7lti4.jpg",
+      "AssetFile": "D:\\Desarrollos\\.NET\\ApiServiciosAngular\\ApiServiciosAngular\\ApiServiciosAngular\\wwwroot\\imagenes\\Cloudservices.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "230774"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"iHqEvoHASGCaek9UrYkJl/Td1Ywbl6GQmWuPU6Qt1xc=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sun, 14 Sep 2025 02:29:37 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "8o96z7lti4"
+        },
+        {
+          "Name": "label",
+          "Value": "imagenes/Cloudservices.jpg"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-iHqEvoHASGCaek9UrYkJl/Td1Ywbl6GQmWuPU6Qt1xc="
+        }
+      ]
+    },
+    {
+      "Route": "imagenes/Cloudservices.jpg",
+      "AssetFile": "D:\\Desarrollos\\.NET\\ApiServiciosAngular\\ApiServiciosAngular\\ApiServiciosAngular\\wwwroot\\imagenes\\Cloudservices.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "230774"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"iHqEvoHASGCaek9UrYkJl/Td1Ywbl6GQmWuPU6Qt1xc=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sun, 14 Sep 2025 02:29:37 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-iHqEvoHASGCaek9UrYkJl/Td1Ywbl6GQmWuPU6Qt1xc="
+        }
+      ]
+    },
+    {
+      "Route": "imagenes/ConsultoriaTecnologica.jpg",
+      "AssetFile": "D:\\Desarrollos\\.NET\\ApiServiciosAngular\\ApiServiciosAngular\\ApiServiciosAngular\\wwwroot\\imagenes\\ConsultoriaTecnologica.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "6027"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"7sr/gf85U6WNl6tsgkPmWFFcqxiOJ73HBi5067lwhfk=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sun, 14 Sep 2025 02:27:56 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-7sr/gf85U6WNl6tsgkPmWFFcqxiOJ73HBi5067lwhfk="
+        }
+      ]
+    },
+    {
+      "Route": "imagenes/ConsultoriaTecnologica.u9jqpuafth.jpg",
+      "AssetFile": "D:\\Desarrollos\\.NET\\ApiServiciosAngular\\ApiServiciosAngular\\ApiServiciosAngular\\wwwroot\\imagenes\\ConsultoriaTecnologica.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "6027"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"7sr/gf85U6WNl6tsgkPmWFFcqxiOJ73HBi5067lwhfk=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sun, 14 Sep 2025 02:27:56 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "u9jqpuafth"
+        },
+        {
+          "Name": "label",
+          "Value": "imagenes/ConsultoriaTecnologica.jpg"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-7sr/gf85U6WNl6tsgkPmWFFcqxiOJ73HBi5067lwhfk="
+        }
+      ]
+    },
+    {
+      "Route": "imagenes/DesarrolloMovil.jpg",
+      "AssetFile": "D:\\Desarrollos\\.NET\\ApiServiciosAngular\\ApiServiciosAngular\\ApiServiciosAngular\\wwwroot\\imagenes\\DesarrolloMovil.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "36322"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"4PbqSzjglPIJkcmf3V9NmfkXgMTtFmc22QWQYSlfuxc=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sun, 14 Sep 2025 02:27:12 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-4PbqSzjglPIJkcmf3V9NmfkXgMTtFmc22QWQYSlfuxc="
+        }
+      ]
+    },
+    {
+      "Route": "imagenes/DesarrolloMovil.ou5leembsf.jpg",
+      "AssetFile": "D:\\Desarrollos\\.NET\\ApiServiciosAngular\\ApiServiciosAngular\\ApiServiciosAngular\\wwwroot\\imagenes\\DesarrolloMovil.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "36322"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"4PbqSzjglPIJkcmf3V9NmfkXgMTtFmc22QWQYSlfuxc=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sun, 14 Sep 2025 02:27:12 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "ou5leembsf"
+        },
+        {
+          "Name": "label",
+          "Value": "imagenes/DesarrolloMovil.jpg"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-4PbqSzjglPIJkcmf3V9NmfkXgMTtFmc22QWQYSlfuxc="
+        }
+      ]
+    },
+    {
+      "Route": "imagenes/desarrollosoftware.5s69lj19bx.jpg",
+      "AssetFile": "D:\\Desarrollos\\.NET\\ApiServiciosAngular\\ApiServiciosAngular\\ApiServiciosAngular\\wwwroot\\imagenes\\desarrollosoftware.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "10377"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"lTvZnRovdNA6noYV0/OafsBUlohuaz5VouQYU31FR7A=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sun, 14 Sep 2025 02:24:21 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "5s69lj19bx"
+        },
+        {
+          "Name": "label",
+          "Value": "imagenes/desarrollosoftware.jpg"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-lTvZnRovdNA6noYV0/OafsBUlohuaz5VouQYU31FR7A="
+        }
+      ]
+    },
+    {
+      "Route": "imagenes/desarrollosoftware.jpg",
+      "AssetFile": "D:\\Desarrollos\\.NET\\ApiServiciosAngular\\ApiServiciosAngular\\ApiServiciosAngular\\wwwroot\\imagenes\\desarrollosoftware.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "10377"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"lTvZnRovdNA6noYV0/OafsBUlohuaz5VouQYU31FR7A=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sun, 14 Sep 2025 02:24:21 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-lTvZnRovdNA6noYV0/OafsBUlohuaz5VouQYU31FR7A="
+        }
+      ]
+    },
+    {
+      "Route": "imagenes/Diseñopagweb.jpg",
+      "AssetFile": "D:\\Desarrollos\\.NET\\ApiServiciosAngular\\ApiServiciosAngular\\ApiServiciosAngular\\wwwroot\\imagenes\\Diseñopagweb.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "117417"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"hX0CgeIPR9z55/ZD/jqvBNrjYE/E7voakyKnCblAykE=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sun, 14 Sep 2025 02:26:21 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-hX0CgeIPR9z55/ZD/jqvBNrjYE/E7voakyKnCblAykE="
+        }
+      ]
+    },
+    {
+      "Route": "imagenes/Diseñopagweb.v7mgqxf9id.jpg",
+      "AssetFile": "D:\\Desarrollos\\.NET\\ApiServiciosAngular\\ApiServiciosAngular\\ApiServiciosAngular\\wwwroot\\imagenes\\Diseñopagweb.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "117417"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"hX0CgeIPR9z55/ZD/jqvBNrjYE/E7voakyKnCblAykE=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sun, 14 Sep 2025 02:26:21 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "v7mgqxf9id"
+        },
+        {
+          "Name": "label",
+          "Value": "imagenes/Diseñopagweb.jpg"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-hX0CgeIPR9z55/ZD/jqvBNrjYE/E7voakyKnCblAykE="
+        }
+      ]
+    },
+    {
+      "Route": "imagenes/inteligenciaartificial.jpg",
+      "AssetFile": "D:\\Desarrollos\\.NET\\ApiServiciosAngular\\ApiServiciosAngular\\ApiServiciosAngular\\wwwroot\\imagenes\\inteligenciaartificial.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "90462"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"+RJmHOcGP2ewA3Dd2v8uq2sbuSK+rHg5d0AA6wtYVD0=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sun, 14 Sep 2025 02:34:29 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-+RJmHOcGP2ewA3Dd2v8uq2sbuSK+rHg5d0AA6wtYVD0="
+        }
+      ]
+    },
+    {
+      "Route": "imagenes/inteligenciaartificial.rrm7m2ihac.jpg",
+      "AssetFile": "D:\\Desarrollos\\.NET\\ApiServiciosAngular\\ApiServiciosAngular\\ApiServiciosAngular\\wwwroot\\imagenes\\inteligenciaartificial.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "90462"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"+RJmHOcGP2ewA3Dd2v8uq2sbuSK+rHg5d0AA6wtYVD0=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sun, 14 Sep 2025 02:34:29 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "rrm7m2ihac"
+        },
+        {
+          "Name": "label",
+          "Value": "imagenes/inteligenciaartificial.jpg"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-+RJmHOcGP2ewA3Dd2v8uq2sbuSK+rHg5d0AA6wtYVD0="
+        }
+      ]
+    },
+    {
+      "Route": "imagenes/outsorcing.jpg",
+      "AssetFile": "D:\\Desarrollos\\.NET\\ApiServiciosAngular\\ApiServiciosAngular\\ApiServiciosAngular\\wwwroot\\imagenes\\outsorcing.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "46415"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"xhEnq2tdcnVak0ppaZrTBLJ6n5ET4zejb5IzJUCETSA=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sun, 14 Sep 2025 02:28:44 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-xhEnq2tdcnVak0ppaZrTBLJ6n5ET4zejb5IzJUCETSA="
+        }
+      ]
+    },
+    {
+      "Route": "imagenes/outsorcing.m4y0tiiqyr.jpg",
+      "AssetFile": "D:\\Desarrollos\\.NET\\ApiServiciosAngular\\ApiServiciosAngular\\ApiServiciosAngular\\wwwroot\\imagenes\\outsorcing.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "46415"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"xhEnq2tdcnVak0ppaZrTBLJ6n5ET4zejb5IzJUCETSA=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sun, 14 Sep 2025 02:28:44 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "m4y0tiiqyr"
+        },
+        {
+          "Name": "label",
+          "Value": "imagenes/outsorcing.jpg"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-xhEnq2tdcnVak0ppaZrTBLJ6n5ET4zejb5IzJUCETSA="
+        }
+      ]
+    },
+    {
+      "Route": "imagenes/Soporteymantenimientosoftware.87g4bypn7x.jpg",
+      "AssetFile": "D:\\Desarrollos\\.NET\\ApiServiciosAngular\\ApiServiciosAngular\\ApiServiciosAngular\\wwwroot\\imagenes\\Soporteymantenimientosoftware.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "50717"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"/NH9GN7g4AqENZ+z/rMqzEY66np9pvk0XjJf6e6rDoM=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sun, 14 Sep 2025 02:32:15 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "87g4bypn7x"
+        },
+        {
+          "Name": "label",
+          "Value": "imagenes/Soporteymantenimientosoftware.jpg"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-/NH9GN7g4AqENZ+z/rMqzEY66np9pvk0XjJf6e6rDoM="
+        }
+      ]
+    },
+    {
+      "Route": "imagenes/Soporteymantenimientosoftware.jpg",
+      "AssetFile": "D:\\Desarrollos\\.NET\\ApiServiciosAngular\\ApiServiciosAngular\\ApiServiciosAngular\\wwwroot\\imagenes\\Soporteymantenimientosoftware.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "50717"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"/NH9GN7g4AqENZ+z/rMqzEY66np9pvk0XjJf6e6rDoM=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sun, 14 Sep 2025 02:32:15 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-/NH9GN7g4AqENZ+z/rMqzEY66np9pvk0XjJf6e6rDoM="
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+@ApiServiciosAngular_HostAddress = http://localhost:5217
+
+GET {{ApiServiciosAngular_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
